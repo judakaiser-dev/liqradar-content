@@ -1,0 +1,209 @@
+{
+ "title": "3,6 Millionen weg in einer Sekunde",
+ "scenes": [
+  {
+   "say": "Drei Komma sechs Millionen Dollar.",
+   "pose": "01_schockiert",
+   "shake": true,
+   "overlays": [
+    {
+     "text": "$3.606.500",
+     "y": 430,
+     "size": 150,
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "say": "Weg in einer einzigen Sekunde.",
+   "pose": "08_facepalm",
+   "overlays": [
+    {
+     "text": "IN 1 SEKUNDE",
+     "y": 430,
+     "size": 120,
+     "color": "white",
+     "weight": "mono"
+    }
+   ]
+  },
+  {
+   "say": "Heute um 15:51 Uhr wurde auf OKX ein Bitcoin-Short zwangsgeschlossen, bei 50.481 Dollar.",
+   "pose": "03_zeigt",
+   "side": -1,
+   "overlays": [
+    {
+     "text": "15:51 UHR",
+     "y": 300,
+     "size": 90,
+     "color": "cyan",
+     "weight": "mono"
+    },
+    {
+     "text": "BTC-SHORT @ 50.481 $",
+     "y": 440,
+     "size": 80,
+     "color": "white",
+     "at": 0.35
+    }
+   ],
+   "tts": "Heute um fünfzehn Uhr einundfünfzig wurde auf OKX ein Bitcoin-Short zwangsgeschlossen, bei fünfzigtausendvierhunderteinundachtzig Dollar."
+  },
+  {
+   "say": "Jemand hatte mit Hebel auf fallende Kurse gesetzt.",
+   "pose": "06_denkt",
+   "overlays": [
+    {
+     "text": "SHORT + HEBEL",
+     "y": 430,
+     "size": 110,
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "say": "Bitcoin stieg, und die Börse hat die Position einfach automatisch geschlossen.",
+   "pose": "10_stopp",
+   "shake": true,
+   "overlays": [
+    {
+     "text": "BTC ▲",
+     "y": 280,
+     "size": 100,
+     "color": "green"
+    },
+    {
+     "text": "LIQUIDIERT",
+     "y": 440,
+     "size": 130,
+     "color": "white",
+     "bg": "red",
+     "rot": 6,
+     "at": 0.45
+    }
+   ]
+  },
+  {
+   "say": "Das nennt man Liquidation.",
+   "pose": "07_tablet",
+   "overlays": [
+    {
+     "text": "LIQUIDATION\n= Zwangsschließung",
+     "y": 430,
+     "size": 90,
+     "color": "cyan"
+    }
+   ]
+  },
+  {
+   "say": "Und er war nicht allein: Rund 320 Millionen Dollar an Shorts wurden in 24 Stunden liquidiert.",
+   "pose": "03_zeigt",
+   "side": 1,
+   "overlays": [
+    {
+     "text": "$320 MIO",
+     "y": 370,
+     "size": 160,
+     "color": "red"
+    },
+    {
+     "text": "Shorts liquidiert · 24 h · marktweit",
+     "y": 500,
+     "size": 50,
+     "color": "white",
+     "weight": "Bold",
+     "at": 0.3
+    },
+    {
+     "text": "Quelle: CoinDesk",
+     "y": 1640,
+     "size": 38,
+     "color": "white",
+     "weight": "Bold",
+     "at": 0.3
+    }
+   ],
+   "tts": "Und er war nicht allein: Rund dreihundertzwanzig Millionen Dollar an Shorts wurden in vierundzwanzig Stunden liquidiert."
+  },
+  {
+   "say": "Am Markt zählt nicht, ob du recht hast.",
+   "pose": "06_denkt",
+   "overlays": [
+    {
+     "text": "RECHT HABEN?",
+     "y": 430,
+     "size": 110,
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "say": "Sondern ob du lange genug durchhältst.",
+   "pose": "09_heldenpose",
+   "overlays": [
+    {
+     "text": "DURCHHALTEN.",
+     "y": 430,
+     "size": 120,
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "say": "Ich halte übrigens immer durch.",
+   "pose": "05_jubelt",
+   "overlays": []
+  },
+  {
+   "say": "Ich hab einfach nichts mehr, was man liquidieren kann.",
+   "pose": "04_weint",
+   "shake": true,
+   "overlays": [
+    {
+     "text": "Kontostand: 0,00 $",
+     "y": 430,
+     "size": 90,
+     "color": "red",
+     "weight": "mono",
+     "bg": "navy"
+    }
+   ]
+  },
+  {
+   "say": "Solche Wale siehst du live auf LiqRadar. Link in Bio.",
+   "pose": "07_tablet",
+   "side": 0,
+   "image": "assets/liqradar_screen.jpg",
+   "crop": [
+    0,
+    0.04,
+    1,
+    0.66
+   ],
+   "overlays": [
+    {
+     "text": "LINK IN BIO",
+     "y": 1560,
+     "size": 90,
+     "color": "white",
+     "bg": "cyan",
+     "at": 0.4
+    }
+   ],
+   "pose_y": 420
+  },
+  {
+   "say": "Keine Anlageberatung.",
+   "pose": "09_heldenpose",
+   "overlays": [
+    {
+     "text": "Keine Anlageberatung",
+     "y": 430,
+     "size": 70,
+     "color": "white",
+     "weight": "Bold"
+    }
+   ]
+  }
+ ]
+}

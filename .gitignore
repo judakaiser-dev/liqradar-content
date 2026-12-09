@@ -1,0 +1,4 @@
+out/*.mp4
+out/*_roh*.mp3
+__pycache__/
+*.pyc

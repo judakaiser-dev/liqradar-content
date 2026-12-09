@@ -1,0 +1,186 @@
+{
+ "names": [
+  "01_schockiert",
+  "02_lacht",
+  "03_zeigt",
+  "04_weint",
+  "05_jubelt",
+  "06_denkt",
+  "07_tablet",
+  "08_facepalm",
+  "09_heldenpose",
+  "10_stopp"
+ ],
+ "requests": [
+  {
+   "index": 0,
+   "params": {
+    "model": "seedream_5_5",
+    "aspect_ratio": "9:16",
+    "resolution": "1.5k",
+    "background": "transparent",
+    "use_unlim": false,
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "cfeb88df-bb2b-49ea-bae4-eddb47381a8b"
+     }
+    ],
+    "prompt": "Use the attached image as the exact character reference: the same man with the same face, short hair, beard, blue eye mask, the same blue and gold superhero suit with the gold radar medallion on the chest, blue cape, gold belt with brown pouches and gold boots. Same 3D collectible-figure render style and lighting. Remove the display base. Full body, vertical 9:16, character centered with some space around, isolated on a fully transparent background, no floor, no shadow plate, no text, no letters, no logos besides the chest radar medallion. Pose and expression: both hands on his cheeks, mouth wide open, eyes wide in shock, leaning back."
+   }
+  },
+  {
+   "index": 1,
+   "params": {
+    "model": "seedream_5_5",
+    "aspect_ratio": "9:16",
+    "resolution": "1.5k",
+    "background": "transparent",
+    "use_unlim": false,
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "cfeb88df-bb2b-49ea-bae4-eddb47381a8b"
+     }
+    ],
+    "prompt": "Use the attached image as the exact character reference: the same man with the same face, short hair, beard, blue eye mask, the same blue and gold superhero suit with the gold radar medallion on the chest, blue cape, gold belt with brown pouches and gold boots. Same 3D collectible-figure render style and lighting. Remove the display base. Full body, vertical 9:16, character centered with some space around, isolated on a fully transparent background, no floor, no shadow plate, no text, no letters, no logos besides the chest radar medallion. Pose and expression: laughing heartily with head tilted back, one hand on his belly, the other pointing forward."
+   }
+  },
+  {
+   "index": 2,
+   "params": {
+    "model": "seedream_5_5",
+    "aspect_ratio": "9:16",
+    "resolution": "1.5k",
+    "background": "transparent",
+    "use_unlim": false,
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "cfeb88df-bb2b-49ea-bae4-eddb47381a8b"
+     }
+    ],
+    "prompt": "Use the attached image as the exact character reference: the same man with the same face, short hair, beard, blue eye mask, the same blue and gold superhero suit with the gold radar medallion on the chest, blue cape, gold belt with brown pouches and gold boots. Same 3D collectible-figure render style and lighting. Remove the display base. Full body, vertical 9:16, character centered with some space around, isolated on a fully transparent background, no floor, no shadow plate, no text, no letters, no logos besides the chest radar medallion. Pose and expression: standing confidently, pointing with his right arm stretched out to the side at something off-frame, smirking."
+   }
+  },
+  {
+   "index": 3,
+   "params": {
+    "model": "seedream_5_5",
+    "aspect_ratio": "9:16",
+    "resolution": "1.5k",
+    "background": "transparent",
+    "use_unlim": false,
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "cfeb88df-bb2b-49ea-bae4-eddb47381a8b"
+     }
+    ],
+    "prompt": "Use the attached image as the exact character reference: the same man with the same face, short hair, beard, blue eye mask, the same blue and gold superhero suit with the gold radar medallion on the chest, blue cape, gold belt with brown pouches and gold boots. Same 3D collectible-figure render style and lighting. Remove the display base. Full body, vertical 9:16, character centered with some space around, isolated on a fully transparent background, no floor, no shadow plate, no text, no letters, no logos besides the chest radar medallion. Pose and expression: comically crying with big cartoon tears, shoulders slumped, holding a crumpled red receipt."
+   }
+  },
+  {
+   "index": 4,
+   "params": {
+    "model": "seedream_5_5",
+    "aspect_ratio": "9:16",
+    "resolution": "1.5k",
+    "background": "transparent",
+    "use_unlim": false,
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "cfeb88df-bb2b-49ea-bae4-eddb47381a8b"
+     }
+    ],
+    "prompt": "Use the attached image as the exact character reference: the same man with the same face, short hair, beard, blue eye mask, the same blue and gold superhero suit with the gold radar medallion on the chest, blue cape, gold belt with brown pouches and gold boots. Same 3D collectible-figure render style and lighting. Remove the display base. Full body, vertical 9:16, character centered with some space around, isolated on a fully transparent background, no floor, no shadow plate, no text, no letters, no logos besides the chest radar medallion. Pose and expression: jumping in celebration with both fists in the air, big grin, cape flying."
+   }
+  },
+  {
+   "index": 5,
+   "params": {
+    "model": "seedream_5_5",
+    "aspect_ratio": "9:16",
+    "resolution": "1.5k",
+    "background": "transparent",
+    "use_unlim": false,
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "cfeb88df-bb2b-49ea-bae4-eddb47381a8b"
+     }
+    ],
+    "prompt": "Use the attached image as the exact character reference: the same man with the same face, short hair, beard, blue eye mask, the same blue and gold superhero suit with the gold radar medallion on the chest, blue cape, gold belt with brown pouches and gold boots. Same 3D collectible-figure render style and lighting. Remove the display base. Full body, vertical 9:16, character centered with some space around, isolated on a fully transparent background, no floor, no shadow plate, no text, no letters, no logos besides the chest radar medallion. Pose and expression: thinking pose, one hand on his chin, looking up to the side, one eyebrow raised."
+   }
+  },
+  {
+   "index": 6,
+   "params": {
+    "model": "seedream_5_5",
+    "aspect_ratio": "9:16",
+    "resolution": "1.5k",
+    "background": "transparent",
+    "use_unlim": false,
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "cfeb88df-bb2b-49ea-bae4-eddb47381a8b"
+     }
+    ],
+    "prompt": "Use the attached image as the exact character reference: the same man with the same face, short hair, beard, blue eye mask, the same blue and gold superhero suit with the gold radar medallion on the chest, blue cape, gold belt with brown pouches and gold boots. Same 3D collectible-figure render style and lighting. Remove the display base. Full body, vertical 9:16, character centered with some space around, isolated on a fully transparent background, no floor, no shadow plate, no text, no letters, no logos besides the chest radar medallion. Pose and expression: holding a tablet in front of his chest with both hands, the screen facing the viewer showing a dark navy dashboard with red and green bars, smiling proudly."
+   }
+  },
+  {
+   "index": 7,
+   "params": {
+    "model": "seedream_5_5",
+    "aspect_ratio": "9:16",
+    "resolution": "1.5k",
+    "background": "transparent",
+    "use_unlim": false,
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "cfeb88df-bb2b-49ea-bae4-eddb47381a8b"
+     }
+    ],
+    "prompt": "Use the attached image as the exact character reference: the same man with the same face, short hair, beard, blue eye mask, the same blue and gold superhero suit with the gold radar medallion on the chest, blue cape, gold belt with brown pouches and gold boots. Same 3D collectible-figure render style and lighting. Remove the display base. Full body, vertical 9:16, character centered with some space around, isolated on a fully transparent background, no floor, no shadow plate, no text, no letters, no logos besides the chest radar medallion. Pose and expression: facepalm with one hand covering his eyes, other hand on his hip, embarrassed."
+   }
+  },
+  {
+   "index": 8,
+   "params": {
+    "model": "seedream_5_5",
+    "aspect_ratio": "9:16",
+    "resolution": "1.5k",
+    "background": "transparent",
+    "use_unlim": false,
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "cfeb88df-bb2b-49ea-bae4-eddb47381a8b"
+     }
+    ],
+    "prompt": "Use the attached image as the exact character reference: the same man with the same face, short hair, beard, blue eye mask, the same blue and gold superhero suit with the gold radar medallion on the chest, blue cape, gold belt with brown pouches and gold boots. Same 3D collectible-figure render style and lighting. Remove the display base. Full body, vertical 9:16, character centered with some space around, isolated on a fully transparent background, no floor, no shadow plate, no text, no letters, no logos besides the chest radar medallion. Pose and expression: classic hero pose, fists on hips, chest out, cape blowing, confident smile."
+   }
+  },
+  {
+   "index": 9,
+   "params": {
+    "model": "seedream_5_5",
+    "aspect_ratio": "9:16",
+    "resolution": "1.5k",
+    "background": "transparent",
+    "use_unlim": false,
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "cfeb88df-bb2b-49ea-bae4-eddb47381a8b"
+     }
+    ],
+    "prompt": "Use the attached image as the exact character reference: the same man with the same face, short hair, beard, blue eye mask, the same blue and gold superhero suit with the gold radar medallion on the chest, blue cape, gold belt with brown pouches and gold boots. Same 3D collectible-figure render style and lighting. Remove the display base. Full body, vertical 9:16, character centered with some space around, isolated on a fully transparent background, no floor, no shadow plate, no text, no letters, no logos besides the chest radar medallion. Pose and expression: holding one palm toward the viewer in a stop gesture, serious warning face, other hand behind his back."
+   }
+  }
+ ]
+}
