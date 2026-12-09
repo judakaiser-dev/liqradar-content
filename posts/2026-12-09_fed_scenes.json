@@ -1,0 +1,253 @@
+{
+ "title": "Fed erhöht – 30 Mio liquidiert auf beiden Seiten",
+ "scenes": [
+  {
+   "say": "Die Fed hat gerade die Zinsen erhöht.",
+   "pose": "01_schockiert",
+   "shake": true,
+   "overlays": [
+    {
+     "text": "FED: ZINSEN ▲",
+     "y": 330,
+     "size": 120,
+     "color": "red"
+    },
+    {
+     "text": "4,00 – 4,25 %",
+     "y": 470,
+     "size": 80,
+     "color": "white",
+     "weight": "mono",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "say": "Und Bitcoin? Minus 3,5 Prozent in 40 Minuten.",
+   "tts": "Und Bitcoin? Minus dreieinhalb Prozent in vierzig Minuten.",
+   "pose": "08_facepalm",
+   "overlays": [
+    {
+     "text": "BTC −3,5 %",
+     "y": 340,
+     "size": 140,
+     "color": "red"
+    },
+    {
+     "text": "in 40 Minuten",
+     "y": 480,
+     "size": 60,
+     "color": "white",
+     "weight": "Bold",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "say": "Von 50.896 auf 49.100 Dollar.",
+   "tts": "Von fünfzigtausendachthundertsechsundneunzig auf neunundvierzigtausendeinhundert Dollar.",
+   "pose": "03_zeigt",
+   "side": 1,
+   "overlays": [
+    {
+     "text": "50.896 $ → 49.100 $",
+     "y": 380,
+     "size": 90,
+     "color": "white",
+     "weight": "mono",
+     "bg": "navy"
+    }
+   ]
+  },
+  {
+   "say": "Ein Viertelpunkt rauf, einstimmig. Und die Fed deutet an: Das war vielleicht nicht die letzte Erhöhung.",
+   "tts": "Ein Viertelpunkt rauf, einstimmig. Und die Fed deutet an: Das war vielleicht nicht die letzte Erhöhung.",
+   "pose": "06_denkt",
+   "overlays": [
+    {
+     "text": "+0,25 %-PUNKTE · 12:0",
+     "y": 340,
+     "size": 80,
+     "color": "gold"
+    },
+    {
+     "text": "weitere Erhöhungen möglich",
+     "y": 470,
+     "size": 56,
+     "color": "white",
+     "weight": "Bold",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Das Ergebnis seit 20 Uhr, nur auf OKX: 30 Millionen Dollar liquidiert.",
+   "tts": "Das Ergebnis seit zwanzig Uhr, nur auf OKX: dreißig Millionen Dollar liquidiert.",
+   "pose": "01_schockiert",
+   "overlays": [
+    {
+     "text": "$30,4 MIO",
+     "y": 350,
+     "size": 160,
+     "color": "red"
+    },
+    {
+     "text": "liquidiert auf OKX · seit 20 Uhr",
+     "y": 490,
+     "size": 50,
+     "color": "white",
+     "weight": "Bold",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "say": "Und das Verrückte: Es hat beide Seiten erwischt.",
+   "pose": "10_stopp",
+   "overlays": [
+    {
+     "text": "BEIDE SEITEN",
+     "y": 380,
+     "size": 130,
+     "color": "white",
+     "bg": "red",
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "say": "19 Millionen Longs. 11 Millionen Shorts.",
+   "tts": "Neunzehn Millionen Longs. Elf Millionen Shorts.",
+   "pose": "03_zeigt",
+   "side": 1,
+   "overlays": [
+    {
+     "text": "LONGS  19,2 MIO $",
+     "y": 320,
+     "size": 90,
+     "color": "red",
+     "weight": "mono"
+    },
+    {
+     "text": "SHORTS 11,3 MIO $",
+     "y": 460,
+     "size": 90,
+     "color": "green",
+     "weight": "mono",
+     "at": 0.45
+    }
+   ]
+  },
+  {
+   "say": "Erst runter, dann wieder rauf. Wer Hebel hatte, wurde in beide Richtungen rasiert.",
+   "pose": "08_facepalm",
+   "shake": true,
+   "overlays": [
+    {
+     "text": "▼  ▲  ▼",
+     "y": 360,
+     "size": 150,
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "say": "Größter Einzelfall: ein ETH-Long über 731.930 Dollar.",
+   "tts": "Größter Einzelfall: ein ETH-Long über siebenhunderteinunddreißigtausend Dollar.",
+   "pose": "01_schockiert",
+   "overlays": [
+    {
+     "text": "$731.930",
+     "y": 340,
+     "size": 150,
+     "color": "red",
+     "weight": "mono"
+    },
+    {
+     "text": "ETH-LONG · 20:36 UHR · OKX",
+     "y": 480,
+     "size": 52,
+     "color": "white",
+     "weight": "Bold",
+     "at": 0.35
+    }
+   ]
+  },
+  {
+   "say": "Höhere Zinsen heißen: weniger billiges Geld. Und das spüren riskante Anlagen wie Krypto meistens zuerst.",
+   "pose": "06_denkt",
+   "overlays": [
+    {
+     "text": "ZINS ▲  =  DRUCK AUF KRYPTO",
+     "y": 380,
+     "size": 70,
+     "color": "white",
+     "bg": "navy"
+    }
+   ]
+  },
+  {
+   "say": "Ich? Ich hatte keinen Hebel. Ich hatte Popcorn.",
+   "pose": "02_lacht",
+   "overlays": [
+    {
+     "text": "KEIN HEBEL.",
+     "y": 340,
+     "size": 110,
+     "color": "green"
+    },
+    {
+     "text": "NUR POPCORN.",
+     "y": 470,
+     "size": 80,
+     "color": "gold",
+     "at": 0.55
+    }
+   ]
+  },
+  {
+   "say": "Welche Zonen jetzt brennen, siehst du live auf LiqRadar. Die Adresse steht unten.",
+   "tts": "Welche Zonen jetzt brennen, siehst du live auf LiqRadar. Die Adresse steht unten.",
+   "pose": "07_tablet",
+   "side": 0,
+   "image": "assets/liqradar_screen.jpg",
+   "crop": [
+    0,
+    0.04,
+    1,
+    0.66
+   ],
+   "pose_y": 420,
+   "overlays": [
+    {
+     "text": "liqradar.netlify.app",
+     "y": 1560,
+     "size": 80,
+     "color": "white",
+     "bg": "cyan",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "say": "Keine Anlageberatung.",
+   "pose": "09_heldenpose",
+   "overlays": [
+    {
+     "text": "Keine Anlageberatung",
+     "y": 430,
+     "size": 70,
+     "color": "white",
+     "weight": "Bold"
+    },
+    {
+     "text": "liqradar.netlify.app",
+     "y": 540,
+     "size": 56,
+     "color": "cyan",
+     "weight": "Bold"
+    }
+   ]
+  }
+ ]
+}
