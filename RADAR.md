@@ -12,6 +12,7 @@ Bindende Regeln stehen in `PIPELINE.md` und `DAILY.md`.
    - Börse pleite oder gehackt, Hack über 50 Mio $
    - Stablecoin verliert seine Bindung (Depeg)
    - Verbot oder große Regulierung in USA oder EU
+   - **XRP/Ripple:** Gerichtsentscheid, SEC, XRP-ETF, große Bank-Partnerschaft, Ripple-Stablecoin
    - Aussage von Fed-Chef oder US-Präsident, die den Markt bewegt
 
    Nur **eindeutige, von mindestens 2 seriösen Quellen bestätigte** Ereignisse zählen. Gerüchte zählen nicht.

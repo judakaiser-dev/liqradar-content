@@ -2,7 +2,8 @@
 """News-Radar: stündlicher Schnell-Check, ob ein Eil-Video nötig ist.
 
 Prüft:
-  - Kurssprung: BTC/ETH in 60 Minuten > 3 %
+  - Kurssprung: BTC/ETH in 60 Minuten > 3 %, XRP > 5 %
+  - XRP-Liquidationen auf OKX > 3 Mio $ in 60 Minuten
   - Liquidations-Welle auf OKX: in 60 Minuten > 20 Mio $ oder eine Einzelliquidation > 1 Mio $
   - Termine aus events.json, die vor 25–95 Minuten stattfanden und noch nicht behandelt sind
   - Tageslimits aus radar_state.json: max. 3 Videos/Tag, 3 h Abstand zwischen Eil-Videos
@@ -24,7 +25,9 @@ EVENTS = ROOT / "events.json"
 NOW = int(time.time() * 1000)
 HOUR = 3600 * 1000
 MAX_PER_DAY, MIN_GAP_H = 3, 3
-TH_MOVE_PCT, TH_LIQ_HOUR, TH_LIQ_SINGLE = 3.0, 20e6, 1e6
+TH_LIQ_HOUR, TH_LIQ_SINGLE = 20e6, 1e6
+# Kurssprung-Schwellen je Coin (XRP schwankt stärker, daher höhere Schwelle)
+TH_MOVE = {"BTC-USDT-SWAP": 3.0, "ETH-USDT-SWAP": 3.0, "XRP-USDT-SWAP": 5.0}
 
 
 def berlin_date():
@@ -53,7 +56,7 @@ def move_60m(inst):
 
 
 def liq_last_hour(ctval):
-    tot = {"long": 0.0, "short": 0.0}; big = None
+    tot = {"long": 0.0, "short": 0.0}; big = None; xrp = 0.0
     for coin in L.COINS:
         before = None
         for _ in range(15):
@@ -69,13 +72,14 @@ def liq_last_hour(ctval):
                 usd = float(x["sz"]) * ctval.get(f"{coin}-USDT-SWAP", 0) * float(x["bkPx"])
                 side = "long" if x["posSide"] == "long" else "short"
                 tot[side] += usd
+                if coin == "XRP": xrp += usd
                 if not big or usd > big["usd"]:
                     big = {"coin": coin, "side": side, "usd": round(usd), "px": float(x["bkPx"]),
                            "time_utc": time.strftime("%H:%M", time.gmtime(ts / 1000))}
             if stop: break
             before = det[-1]["ts"]; time.sleep(0.1)
     return {"long_usd": round(tot["long"]), "short_usd": round(tot["short"]),
-            "total_usd": round(tot["long"] + tot["short"]), "biggest": big}
+            "total_usd": round(tot["long"] + tot["short"]), "xrp_usd": round(xrp), "biggest": big}
 
 
 def main():
@@ -99,11 +103,15 @@ def main():
 
     reasons, data = [], {}
     ctval = L.contract_values()
-    for inst in ("BTC-USDT-SWAP", "ETH-USDT-SWAP"):
+    for inst, th in TH_MOVE.items():
         m = move_60m(inst); data[inst] = m
-        if abs(m["chg_pct"]) >= TH_MOVE_PCT:
-            reasons.append(f"{inst.split('-')[0]} {m['chg_pct']:+.2f} % in 60 Min ({m['open_60m']:.0f} → {m['now']:.0f})")
+        if abs(m["chg_pct"]) >= th:
+            reasons.append(f"{inst.split('-')[0]} {m['chg_pct']:+.2f} % in 60 Min ({m['open_60m']:.4g} → {m['now']:.4g})")
+    # XRP-Liquidationen separat (eigene, niedrigere Schwelle)
+    
     lq = liq_last_hour(ctval); data["okx_liq_60m"] = lq
+    if lq.get("xrp_usd", 0) >= 3e6:
+        reasons.append(f"XRP-Liquidationen auf OKX: {lq['xrp_usd']/1e6:.1f} Mio $ in 60 Min")
     if lq["total_usd"] >= TH_LIQ_HOUR:
         reasons.append(f"Liquidations-Welle auf OKX: {lq['total_usd']/1e6:.1f} Mio $ in 60 Min")
     if lq["biggest"] and lq["biggest"]["usd"] >= TH_LIQ_SINGLE:
