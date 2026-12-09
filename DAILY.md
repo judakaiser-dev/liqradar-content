@@ -10,6 +10,7 @@ Dieser Plan wird jeden Morgen von einer frischen Cloud-Session ausgeführt. `PIP
 ## 1. Daten (immer aktuell)
 - `python3 liq_snapshot.py > snapshot.json` ausführen (dauert ca. 60 s; OKX und Hyperliquid, Bybit und Binance sind gesperrt).
 - Per Websuche die Nachrichten des Tages holen: Fed/CPI-Termine, ETF-Flows, große Krypto-News der letzten 24 h.
+- **Termin-Kalender pflegen:** Marktbewegende Termine der nächsten 7 Tage in `events.json` eintragen, mit Uhrzeit in UTC. Gemeint sind: Fed-Zinsentscheid, US-Inflation (CPI), US-Arbeitsmarkt (NFP), EZB-Zinsentscheid, große ETF-Fristen. Format: `{"id": "cpi-2026-12-15", "name": "US-Inflation (CPI)", "time_utc": "2026-12-15T13:30:00Z", "covered": false}`. Vorhandene Einträge nicht doppeln, vergangene löschen. Der stündliche News-Radar (RADAR.md) erstellt 25–95 Minuten nach dem Termin das Eil-Video.
 
 ## 2. Idee → Skript → Viralität (Agenten 1–3)
 - **1 Video pro Tag.** Das stärkste Thema aus Snapshot und News wählen. Bevorzugt: die größte Liquidation, extreme Long/Short-Verhältnisse, Top-Mover oder ein anstehendes Event.
@@ -38,6 +39,7 @@ Dieser Plan wird jeden Morgen von einer frischen Cloud-Session ausgeführt. `PIP
 - Mängel an den zuständigen Agenten zurückgeben, max. 3 Runden. Danach `out/JJJJ-MM-TT_qm.md` schreiben.
 
 ## 6. Sichern
+`python3 radar_check.py --record --morning` ausführen; das Morgen-Video zählt zum Tageslimit von 3 Videos.
 `git add -A && git commit` mit den Commit-Trailern aus der Session. Dann `git push`. Das mp4 bleibt per `.gitignore` außen vor.
 
 ## 7. Freigabe und Upload
