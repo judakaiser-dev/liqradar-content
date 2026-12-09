@@ -18,6 +18,7 @@ Dieser Plan wird jeden Morgen von einer frischen Cloud-Session ausgeführt. `PIP
   - `LINK_IN_BIO: nein`: Am Ende „Alles live auf LiqRadar, die Adresse steht unten. Keine Anlageberatung.“ und Overlay „liqradar.netlify.app“ groß im letzten Bild. Die Adresse kommt auch in die Caption.
 - Skript mit 30–45 s Sprechzeit. Hook in den ersten 2 s. Die Figur spricht in der Ich-Form; sie ist der Nutzer als Comic-Held („Captain Liq“).
 - Zahlen von OKX immer mit „auf OKX“ kennzeichnen. Marktweite Zahlen nur mit Quelle verwenden, die Quelle wird eingeblendet.
+- **Bei Ereignissen** (Zinsentscheid, CPI, ETF-News, Börsen-Crash) immer einen Teil „Was heißt das?“ einbauen: 2–3 Sätze in einfacher Sprache, was das Ereignis für Geld, Kredite und Krypto bedeutet und warum Hebel dann besonders riskant ist. Nur einordnen, keine Kursprognose, keine Kauf- oder Verkaufsempfehlung.
 - Den Viralitäts-Check so lange wiederholen, bis Score ≥ 8 (max. 4 Runden).
 - Ausgabe:
   - `posts/JJJJ-MM-TT.md` mit Skript, Quellen, Score und Caption mit Hashtags und „Keine Anlageberatung“.
