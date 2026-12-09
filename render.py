@@ -11,8 +11,8 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 W, H, FPS = 1080, 1920, 30
 ROOT = Path(__file__).resolve().parent
 NAVY, CYAN, RED, GREEN, GOLD, WHITE = (11, 18, 32), (56, 189, 248), (248, 113, 113), (74, 222, 128), (234, 179, 8), (255, 255, 255)
-F = "/usr/share/fonts/opentype/inter/Inter-{}.otf"
-MONO = "/usr/share/fonts/truetype/jetbrains-mono/JetBrainsMono-ExtraBold.ttf"
+F = str(Path(__file__).resolve().parent / "assets/fonts/Inter-{}.otf")  # Schriften liegen im Repo
+MONO = str(Path(__file__).resolve().parent / "assets/fonts/JetBrainsMono-ExtraBold.ttf")
 _fonts = {}
 
 

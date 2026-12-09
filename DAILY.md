@@ -1,0 +1,44 @@
+# Täglicher Lauf – Ablaufplan für die geplante Session
+
+Dieser Plan wird jeden Morgen von einer frischen Cloud-Session ausgeführt. `PIPELINE.md` enthält die Details zu Agenten, Regeln, Stimme und Upload-Zielen und ist bindend.
+
+## 0. Setup
+1. `add_repo` mit owner `judakaiser-dev`, repo `liqradar-content`, access `push`. Danach nach `/home/user/liqradar-content` klonen und dort arbeiten.
+2. Prüfen, ob `ffmpeg` und `python3 -c "import PIL"` funktionieren. Falls nicht: `apt-get install -y ffmpeg` bzw. `pip install pillow`.
+3. Higgsfield-`balance` abfragen. **Unter 10 Credits:** nicht vertonen, sondern dem Nutzer melden und abbrechen.
+
+## 1. Daten (immer aktuell)
+- `python3 liq_snapshot.py > snapshot.json` ausführen (dauert ca. 60 s; OKX und Hyperliquid, Bybit und Binance sind gesperrt).
+- Per Websuche die Nachrichten des Tages holen: Fed/CPI-Termine, ETF-Flows, große Krypto-News der letzten 24 h.
+
+## 2. Idee → Skript → Viralität (Agenten 1–3)
+- **1 Video pro Tag.** Das stärkste Thema aus Snapshot und News wählen. Bevorzugt: die größte Liquidation, extreme Long/Short-Verhältnisse, Top-Mover oder ein anstehendes Event.
+- Skript mit 30–45 s Sprechzeit. Hook in den ersten 2 s. Die Figur spricht in der Ich-Form; sie ist der Nutzer als Comic-Held („Captain Liq“). Am Ende steht immer „…live auf LiqRadar. Link in Bio. Keine Anlageberatung.“
+- Zahlen von OKX immer mit „auf OKX“ kennzeichnen. Marktweite Zahlen nur mit Quelle verwenden, die Quelle wird eingeblendet.
+- Den Viralitäts-Check so lange wiederholen, bis Score ≥ 8 (max. 4 Runden).
+- Ausgabe:
+  - `posts/JJJJ-MM-TT.md` mit Skript, Quellen, Score und Caption mit Hashtags und „Keine Anlageberatung“.
+  - `posts/JJJJ-MM-TT_scenes.json` im Format von `posts/2026-12-09_post2_scenes.json`: Felder `say`, `tts` (Zahlen ausgeschrieben), `pose` aus `poses/`, `side`, `overlays`, optional `image` und `pose_y`.
+  - Overlays nie über den Kopf legen (y < 520 oder > 1550). Keine Emojis in Overlays.
+
+## 3. Stimme (Agent 4)
+- `generate_audio` mit Modell `seed_audio`, voice_id `7ee0a303-d775-4f09-96b5-e066982901c9`, voice_type `element`, speech_rate 10, format mp3, sample_rate 44100.
+- Prompt ist der Text aller `tts`-Felder, mit Leerzeichen verbunden.
+- Das Ergebnis herunterladen und Pausen kürzen. Der ffmpeg-Befehl steht in PIPELINE.md unter „Stimme“. Ausgabe: `out/JJJJ-MM-TT_voice.mp3`.
+
+## 4. Schnitt (Agent 6)
+`python3 render.py posts/JJJJ-MM-TT_scenes.json out/JJJJ-MM-TT_voice.mp3 out/JJJJ-MM-TT.mp4`
+
+## 5. QM (Agenten 7 und 8)
+- Bei 6–8 Zeitpunkten Einzelbilder extrahieren und ansehen. Gegen die QM-Checkliste in PIPELINE.md prüfen: nichts verdeckt das Gesicht, kein Text läuft über den Rand, Zahlen stimmen mit `snapshot.json` überein, Labels „KI-generiert“ und „Keine Anlageberatung“ vorhanden.
+- Mängel an den zuständigen Agenten zurückgeben, max. 3 Runden. Danach `out/JJJJ-MM-TT_qm.md` schreiben.
+
+## 6. Sichern
+`git add -A && git commit` mit den Commit-Trailern aus der Session. Dann `git push`. Das mp4 bleibt per `.gitignore` außen vor.
+
+## 7. Freigabe und Upload
+- Das Video mit `SendUserFile` schicken, dazu die Caption als kopierbaren Text.
+- Ziel-Account ist **nur** TikTok @liqradar, connector_id `49c9cb7a-8154-4f48-9955-cd93dc7e8bf2`. Niemals den Connector `54dc9a07…` verwenden.
+- Upload-Weg: Das mp4 mit `media_upload`, PUT und `media_confirm` zu Higgsfield hochladen. Dann `tiktok_prepare_publish` mit `mode` DIRECT_POST, `is_aigc` true, Caption als `title`/`description`. Der Nutzer bestätigt den Post im Formular.
+- Falls das Formular nicht erscheint: Der Nutzer lädt das Video aus dem Chat herunter und postet es selbst in der TikTok-App.
+- Nach einem bestätigten Post eine Zeile in `uploads.log` eintragen (Datum, Titel, publish_id) und pushen.
