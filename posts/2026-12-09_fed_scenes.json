@@ -174,8 +174,29 @@
    ]
   },
   {
-   "say": "Höhere Zinsen heißen: weniger billiges Geld. Und das spüren riskante Anlagen wie Krypto meistens zuerst.",
+   "say": "Was heißt das jetzt? Kredite werden teurer. Und Geld auf dem Konto bringt mehr Zinsen.",
    "pose": "06_denkt",
+   "overlays": [
+    {
+     "text": "WAS HEISST DAS?",
+     "y": 320,
+     "size": 100,
+     "color": "gold"
+    },
+    {
+     "text": "Kredite teurer · Sparen lohnt mehr",
+     "y": 450,
+     "size": 54,
+     "color": "white",
+     "weight": "Bold",
+     "at": 0.35
+    }
+   ]
+  },
+  {
+   "say": "Deshalb fließt oft weniger Geld in riskante Anlagen. Krypto spürt das meistens zuerst.",
+   "pose": "03_zeigt",
+   "side": 1,
    "overlays": [
     {
      "text": "ZINS ▲  =  DRUCK AUF KRYPTO",
@@ -183,6 +204,26 @@
      "size": 70,
      "color": "white",
      "bg": "navy"
+    }
+   ]
+  },
+  {
+   "say": "Und weil die Fed noch mehr Erhöhungen andeutet, kann es weiter wackeln. Mit Hebel wird jedes Wackeln gefährlich.",
+   "pose": "10_stopp",
+   "overlays": [
+    {
+     "text": "MEHR SCHWANKUNG MÖGLICH",
+     "y": 340,
+     "size": 76,
+     "color": "red"
+    },
+    {
+     "text": "Hebel = Risiko × Hebel",
+     "y": 470,
+     "size": 56,
+     "color": "white",
+     "weight": "Bold",
+     "at": 0.5
     }
    ]
   },
