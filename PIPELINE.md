@@ -107,3 +107,6 @@ Jeder Mangel wird dem verantwortlichen Agenten zugeordnet und mit konkreter Anwe
 - Nachbearbeitung (lokal, kostenlos): Pausen auf max. 0,25 s kürzen, Tempo 1,06:
   `ffmpeg -i roh.mp3 -af "silenceremove=stop_periods=-1:stop_duration=0.3:stop_threshold=-38dB:stop_silence=0.25,atempo=1.06" voice.mp3`
 - Die Preset-Stimme „Marcus“ wurde vom Nutzer abgelehnt und darf nicht mehr verwendet werden.
+
+## App-Status
+APP_ONLINE: nein (Stand 9.12.2026). Die App ist noch nicht öffentlich und das TikTok-Konto ist privat ohne Link. Deshalb gibt es bis auf Weiteres kein „Link in Bio“ (siehe DAILY.md, Call-to-Action).

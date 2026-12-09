@@ -13,7 +13,10 @@ Dieser Plan wird jeden Morgen von einer frischen Cloud-Session ausgeführt. `PIP
 
 ## 2. Idee → Skript → Viralität (Agenten 1–3)
 - **1 Video pro Tag.** Das stärkste Thema aus Snapshot und News wählen. Bevorzugt: die größte Liquidation, extreme Long/Short-Verhältnisse, Top-Mover oder ein anstehendes Event.
-- Skript mit 30–45 s Sprechzeit. Hook in den ersten 2 s. Die Figur spricht in der Ich-Form; sie ist der Nutzer als Comic-Held („Captain Liq“). Am Ende steht immer „…live auf LiqRadar. Link in Bio. Keine Anlageberatung.“
+- **Call-to-Action:** Prüfen, ob `https://liqradar.netlify.app` erreichbar ist (curl; falls der Proxy den Host sperrt, gilt der Eintrag `APP_ONLINE` in PIPELINE.md).
+  - App **online**: Am Ende „…live auf LiqRadar. Link in Bio. Keine Anlageberatung.“
+  - App **nicht online**: Am Ende „Folg mir für die täglichen Liquidationen. Keine Anlageberatung.“ Kein „Link in Bio“ und keinen App-Screenshot mit Aufruf zum Download verwenden.
+- Skript mit 30–45 s Sprechzeit. Hook in den ersten 2 s. Die Figur spricht in der Ich-Form; sie ist der Nutzer als Comic-Held („Captain Liq“).
 - Zahlen von OKX immer mit „auf OKX“ kennzeichnen. Marktweite Zahlen nur mit Quelle verwenden, die Quelle wird eingeblendet.
 - Den Viralitäts-Check so lange wiederholen, bis Score ≥ 8 (max. 4 Runden).
 - Ausgabe:
