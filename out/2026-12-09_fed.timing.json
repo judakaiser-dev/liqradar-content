@@ -1,0 +1,77 @@
+[
+ {
+  "say": "Die Fed hat gerade die Zinsen erhöht.",
+  "t0": 0.0,
+  "t1": 2.15
+ },
+ {
+  "say": "Und Bitcoin? Minus 3,5 Prozent in 40 Minuten.",
+  "t0": 2.15,
+  "t1": 5.43
+ },
+ {
+  "say": "Von 50.896 auf 49.100 Dollar.",
+  "t0": 5.43,
+  "t1": 9.7
+ },
+ {
+  "say": "Ein Viertelpunkt rauf, einstimmig. Und die Fed deutet an: Das war vielleicht nicht die letzte Erhöhung.",
+  "t0": 9.7,
+  "t1": 16.25
+ },
+ {
+  "say": "Das Ergebnis seit 20 Uhr, nur auf OKX: 30 Millionen Dollar liquidiert.",
+  "t0": 16.25,
+  "t1": 19.34
+ },
+ {
+  "say": "Und das Verrückte: Es hat beide Seiten erwischt.",
+  "t0": 19.34,
+  "t1": 21.99
+ },
+ {
+  "say": "19 Millionen Longs. 11 Millionen Shorts.",
+  "t0": 21.99,
+  "t1": 24.93
+ },
+ {
+  "say": "Erst runter, dann wieder rauf. Wer Hebel hatte, wurde in beide Richtungen rasiert.",
+  "t0": 24.93,
+  "t1": 29.67
+ },
+ {
+  "say": "Größter Einzelfall: ein ETH-Long über 731.930 Dollar.",
+  "t0": 29.67,
+  "t1": 33.69
+ },
+ {
+  "say": "Was heißt das jetzt? Kredite werden teurer. Und Geld auf dem Konto bringt mehr Zinsen.",
+  "t0": 33.69,
+  "t1": 38.3
+ },
+ {
+  "say": "Deshalb fließt oft weniger Geld in riskante Anlagen. Krypto spürt das meistens zuerst.",
+  "t0": 38.3,
+  "t1": 43.04
+ },
+ {
+  "say": "Und weil die Fed noch mehr Erhöhungen andeutet, kann es weiter wackeln. Mit Hebel wird jedes Wackeln gefährlich.",
+  "t0": 43.04,
+  "t1": 48.91
+ },
+ {
+  "say": "Ich? Ich hatte keinen Hebel. Ich hatte Popcorn.",
+  "t0": 48.91,
+  "t1": 51.24
+ },
+ {
+  "say": "Welche Zonen jetzt brennen, siehst du live auf LiqRadar. Die Adresse steht unten.",
+  "t0": 51.24,
+  "t1": 55.81
+ },
+ {
+  "say": "Keine Anlageberatung.",
+  "t0": 55.81,
+  "t1": 57.31
+ }
+]
