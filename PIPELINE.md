@@ -109,4 +109,5 @@ Jeder Mangel wird dem verantwortlichen Agenten zugeordnet und mit konkreter Anwe
 - Die Preset-Stimme „Marcus“ wurde vom Nutzer abgelehnt und darf nicht mehr verwendet werden.
 
 ## App-Status
-APP_ONLINE: nein (Stand 9.12.2026). Die App ist noch nicht öffentlich und das TikTok-Konto ist privat ohne Link. Deshalb gibt es bis auf Weiteres kein „Link in Bio“ (siehe DAILY.md, Call-to-Action).
+APP_ONLINE: ja, https://liqradar.netlify.app (Netlify-Projekt „liqradar“, live seit 9.12.2026)
+LINK_IN_BIO: nein. Das TikTok-Konto ist privat und hat noch kein Link-Feld. Umstellen auf „ja“, sobald der Nutzer Business-Konto und Website-Link eingerichtet hat.
