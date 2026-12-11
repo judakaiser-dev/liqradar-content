@@ -45,7 +45,11 @@ Dieser Plan wird jeden Morgen von einer frischen Cloud-Session ausgeführt. `PIP
 
 ## 7. Freigabe und Upload
 - Das Video mit `SendUserFile` schicken, dazu die Caption als kopierbaren Text.
-- Ziel-Account ist **nur** TikTok @liqradar, connector_id `49c9cb7a-8154-4f48-9955-cd93dc7e8bf2`. Niemals den Connector `54dc9a07…` verwenden.
-- Upload-Weg: Das mp4 mit `media_upload`, PUT und `media_confirm` zu Higgsfield hochladen. Dann `tiktok_prepare_publish` mit `mode` DIRECT_POST, `is_aigc` true, Caption als `title`/`description`. Der Nutzer bestätigt den Post im Formular.
-- Falls das Formular nicht erscheint: Der Nutzer lädt das Video aus dem Chat herunter und postet es selbst in der TikTok-App.
-- Nach einem bestätigten Post eine Zeile in `uploads.log` eintragen (Datum, Titel, publish_id) und pushen.
+- **Download-Link fürs Handy:** Das mp4 mit `media_upload`, PUT und `media_confirm` zu Higgsfield hochladen und die zurückgegebene `url` (cloudfront) als Link in die Nachricht schreiben.
+- **Das TikTok-Formular (`tiktok_prepare_publish`) erscheint in Code-Sessions nicht.** Deshalb nicht aufrufen, sondern dem Nutzer diese Schritte schicken:
+  1. Download-Link auf dem Handy öffnen und Video speichern.
+  2. TikTok-App als **@liqradar** → „+“ → Hochladen → Video wählen → Caption einfügen.
+  3. Weitere Optionen: „KI-generierter Inhalt“ an, „Inhalte offenlegen“ → „Deine Marke“.
+  4. Posten. Profil: https://www.tiktok.com/@liqradar
+- Ziel-Account ist **nur** TikTok @liqradar. Niemals den Privat-Account (Connector `54dc9a07…`).
+- Sagt der Nutzer „gepostet“, eine Zeile in `uploads.log` eintragen (Datum, Titel, „manuell in der App“) und pushen.
