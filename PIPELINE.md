@@ -111,3 +111,11 @@ Jeder Mangel wird dem verantwortlichen Agenten zugeordnet und mit konkreter Anwe
 ## App-Status
 APP_ONLINE: ja, https://liqradar.netlify.app (Netlify-Projekt „liqradar“, live seit 9.12.2026)
 LINK_IN_BIO: nein. Das TikTok-Konto ist privat und hat noch kein Link-Feld. Umstellen auf „ja“, sobald der Nutzer Business-Konto und Website-Link eingerichtet hat.
+
+## Nachrichten an den Nutzer
+- **Immer die passenden Links mitschicken**, zu jedem Schritt, den der Nutzer selbst machen soll, und zu jedem Ergebnis:
+  - Routinen bearbeiten: https://claude.ai/code/routines
+  - Connectoren (z. B. Higgsfield): https://claude.ai/settings/connectors
+  - Repo: https://github.com/judakaiser-dev/liqradar-content
+  - App: https://liqradar.netlify.app · Netlify: https://app.netlify.com/projects/liqradar
+  - TikTok-Profil: https://www.tiktok.com/@liqradar
