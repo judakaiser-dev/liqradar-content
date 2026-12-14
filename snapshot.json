@@ -1,237 +1,237 @@
 {
- "generated_utc": "2026-12-11 06:29",
+ "generated_utc": "2026-12-14 08:21",
  "source_note": "Liquidationen nur OKX (Ausschnitt des Gesamtmarkts), Funding OKX/Hyperliquid",
  "okx_liq_24h": {
-  "long_usd": 47663992,
-  "short_usd": 15347085,
+  "long_usd": 19134597,
+  "short_usd": 6179720,
   "long_share_pct": 75.6
  },
  "biggest_liquidations": [
   {
-   "ts": 1796890417004,
+   "ts": 1797177942865,
    "side": "long",
-   "usd": 1543780,
-   "px": 48213.6,
-   "coin": "BTC",
-   "time_utc": "10.12. 08:13"
-  },
-  {
-   "ts": 1796889348187,
-   "side": "long",
-   "usd": 1470277,
-   "px": 48404.5,
-   "coin": "BTC",
-   "time_utc": "10.12. 07:55"
-  },
-  {
-   "ts": 1796892459696,
-   "side": "long",
-   "usd": 861173,
-   "px": 47865.0,
-   "coin": "BTC",
-   "time_utc": "10.12. 08:47"
-  },
-  {
-   "ts": 1796960782313,
-   "side": "long",
-   "usd": 723140,
-   "px": 1446.28,
+   "usd": 736760,
+   "px": 1473.52,
    "coin": "ETH",
-   "time_utc": "11.12. 03:46"
+   "time_utc": "13.12. 16:05"
   },
   {
-   "ts": 1796935919431,
+   "ts": 1797163523099,
    "side": "long",
-   "usd": 622397,
-   "px": 1463.64,
+   "usd": 507597,
+   "px": 1468.12,
    "coin": "ETH",
-   "time_utc": "10.12. 20:51"
+   "time_utc": "13.12. 12:05"
+  },
+  {
+   "ts": 1797152344247,
+   "side": "long",
+   "usd": 483006,
+   "px": 48300.6,
+   "coin": "BTC",
+   "time_utc": "13.12. 08:59"
+  },
+  {
+   "ts": 1797177022013,
+   "side": "long",
+   "usd": 477230,
+   "px": 47723.0,
+   "coin": "BTC",
+   "time_utc": "13.12. 15:50"
+  },
+  {
+   "ts": 1797210758433,
+   "side": "long",
+   "usd": 474556,
+   "px": 47455.6,
+   "coin": "BTC",
+   "time_utc": "14.12. 01:12"
   }
  ],
  "coins": {
   "BTC": {
-   "price": 46619.8,
-   "chg24h": -4.27,
-   "high24h": 48857.8,
-   "low24h": 46372.0,
-   "okx_funding_pct": 0.0019,
-   "liq_long_usd": 30892799,
-   "liq_short_usd": 8477308,
-   "liq_count": 5208,
+   "price": 47233.7,
+   "chg24h": -2.53,
+   "high24h": 48460.1,
+   "low24h": 47101.1,
+   "okx_funding_pct": 0.0001,
+   "liq_long_usd": 11285648,
+   "liq_short_usd": 3074887,
+   "liq_count": 2162,
    "liq_hours_covered": 24.0,
-   "hl_funding_pct_1h": -0.0002,
-   "hl_oi_usd": 1991017746
+   "hl_funding_pct_1h": 0.0013,
+   "hl_oi_usd": 2055210885
   },
   "ETH": {
-   "price": 1442.84,
-   "chg24h": -2.7,
-   "high24h": 1494.06,
-   "low24h": 1436.21,
-   "okx_funding_pct": -0.0009,
-   "liq_long_usd": 11266848,
-   "liq_short_usd": 5742946,
-   "liq_count": 2862,
-   "liq_hours_covered": 23.7,
-   "hl_funding_pct_1h": 0.0006,
-   "hl_oi_usd": 1075892257
+   "price": 1483.78,
+   "chg24h": -0.26,
+   "high24h": 1489.94,
+   "low24h": 1456.36,
+   "okx_funding_pct": 0.0005,
+   "liq_long_usd": 6316346,
+   "liq_short_usd": 2758494,
+   "liq_count": 1262,
+   "liq_hours_covered": 23.5,
+   "hl_funding_pct_1h": 0.0013,
+   "hl_oi_usd": 1126367291
   },
   "SOL": {
-   "price": 57.58,
-   "chg24h": -5.2,
-   "high24h": 60.98,
-   "low24h": 57.31,
-   "okx_funding_pct": 0.0037,
-   "liq_long_usd": 3512930,
-   "liq_short_usd": 813745,
-   "liq_count": 919,
-   "liq_hours_covered": 23.2,
-   "hl_funding_pct_1h": -0.0014,
-   "hl_oi_usd": 252624235
+   "price": 57.68,
+   "chg24h": -0.57,
+   "high24h": 58.27,
+   "low24h": 56.79,
+   "okx_funding_pct": -0.0033,
+   "liq_long_usd": 1052937,
+   "liq_short_usd": 233897,
+   "liq_count": 313,
+   "liq_hours_covered": 23.8,
+   "hl_funding_pct_1h": 0.0013,
+   "hl_oi_usd": 269027125
   },
   "XRP": {
-   "price": 0.7814,
-   "chg24h": -3.96,
-   "high24h": 0.8181,
-   "low24h": 0.7728,
-   "okx_funding_pct": 0.0066,
-   "liq_long_usd": 1063118,
-   "liq_short_usd": 164908,
-   "liq_count": 269,
-   "liq_hours_covered": 23.6,
-   "hl_funding_pct_1h": -0.0003,
-   "hl_oi_usd": 65139613
+   "price": 0.7815,
+   "chg24h": -1.24,
+   "high24h": 0.7932,
+   "low24h": 0.7783,
+   "okx_funding_pct": -0.0011,
+   "liq_long_usd": 267453,
+   "liq_short_usd": 101886,
+   "liq_count": 87,
+   "liq_hours_covered": 23.4,
+   "hl_funding_pct_1h": -0.0023,
+   "hl_oi_usd": 70536894
   },
   "DOGE": {
-   "price": 0.04718,
-   "chg24h": -3.14,
-   "high24h": 0.04912,
-   "low24h": 0.04661,
-   "okx_funding_pct": 0.0035,
-   "liq_long_usd": 669013,
-   "liq_short_usd": 144427,
-   "liq_count": 306,
-   "liq_hours_covered": 23.5,
-   "hl_funding_pct_1h": -0.0003,
-   "hl_oi_usd": 17397862
+   "price": 0.04779,
+   "chg24h": -2.33,
+   "high24h": 0.04896,
+   "low24h": 0.04751,
+   "okx_funding_pct": 0.0084,
+   "liq_long_usd": 137680,
+   "liq_short_usd": 8672,
+   "liq_count": 70,
+   "liq_hours_covered": 23.1,
+   "hl_funding_pct_1h": 0.0003,
+   "hl_oi_usd": 17726335
   },
   "BNB": {
-   "price": 438.9,
-   "chg24h": -2.33,
-   "high24h": 452.85,
-   "low24h": 437.09,
-   "okx_funding_pct": -0.0057,
-   "liq_long_usd": 21200,
+   "price": 446.9,
+   "chg24h": -1.9,
+   "high24h": 456.1,
+   "low24h": 444.02,
+   "okx_funding_pct": 0.01,
+   "liq_long_usd": 58274,
    "liq_short_usd": 0,
-   "liq_count": 22,
-   "liq_hours_covered": 22.2,
-   "hl_funding_pct_1h": -0.0009,
-   "hl_oi_usd": 17892321
+   "liq_count": 8,
+   "liq_hours_covered": 21.8,
+   "hl_funding_pct_1h": 0.0013,
+   "hl_oi_usd": 17225001
   },
   "ADA": {
-   "price": 0.1249,
-   "chg24h": -4.0,
-   "high24h": 0.1314,
-   "low24h": 0.1231,
-   "okx_funding_pct": -0.0106,
-   "liq_long_usd": 47952,
-   "liq_short_usd": 175,
-   "liq_count": 26,
-   "liq_hours_covered": 17.0,
-   "hl_funding_pct_1h": -0.0006,
-   "hl_oi_usd": 18209320
+   "price": 0.1246,
+   "chg24h": -0.64,
+   "high24h": 0.1265,
+   "low24h": 0.1223,
+   "okx_funding_pct": -0.0072,
+   "liq_long_usd": 4985,
+   "liq_short_usd": 209,
+   "liq_count": 7,
+   "liq_hours_covered": 21.6,
+   "hl_funding_pct_1h": -0.0016,
+   "hl_oi_usd": 18938432
   },
   "AVAX": {
-   "price": 5.568,
-   "chg24h": -3.01,
-   "high24h": 5.826,
-   "low24h": 5.519,
-   "okx_funding_pct": 0.0036,
-   "liq_long_usd": 15460,
-   "liq_short_usd": 0,
-   "liq_count": 9,
-   "liq_hours_covered": 21.3,
-   "hl_funding_pct_1h": -0.0027,
-   "hl_oi_usd": 8415761
+   "price": 5.747,
+   "chg24h": -1.79,
+   "high24h": 5.882,
+   "low24h": 5.686,
+   "okx_funding_pct": -0.004,
+   "liq_long_usd": 2576,
+   "liq_short_usd": 223,
+   "liq_count": 6,
+   "liq_hours_covered": 21.4,
+   "hl_funding_pct_1h": -0.0005,
+   "hl_oi_usd": 8135659
   },
   "LINK": {
-   "price": 7.044,
-   "chg24h": -5.45,
-   "high24h": 7.534,
-   "low24h": 7.001,
-   "okx_funding_pct": 0.0006,
-   "liq_long_usd": 57599,
-   "liq_short_usd": 333,
-   "liq_count": 25,
-   "liq_hours_covered": 21.5,
-   "hl_funding_pct_1h": -0.0016,
-   "hl_oi_usd": 20038063
+   "price": 7.267,
+   "chg24h": 0.14,
+   "high24h": 7.347,
+   "low24h": 7.157,
+   "okx_funding_pct": -0.0003,
+   "liq_long_usd": 612,
+   "liq_short_usd": 705,
+   "liq_count": 5,
+   "liq_hours_covered": 15.7,
+   "hl_funding_pct_1h": 0.0013,
+   "hl_oi_usd": 20908194
   },
   "SUI": {
-   "price": 0.5731,
-   "chg24h": -4.4,
-   "high24h": 0.6067,
-   "low24h": 0.5679,
-   "okx_funding_pct": 0.0004,
-   "liq_long_usd": 117072,
-   "liq_short_usd": 3243,
-   "liq_count": 50,
-   "liq_hours_covered": 22.2,
-   "hl_funding_pct_1h": 0.0003,
-   "hl_oi_usd": 12679576
+   "price": 0.5784,
+   "chg24h": -1.88,
+   "high24h": 0.5895,
+   "low24h": 0.5717,
+   "okx_funding_pct": 0.0025,
+   "liq_long_usd": 8087,
+   "liq_short_usd": 747,
+   "liq_count": 14,
+   "liq_hours_covered": 20.3,
+   "hl_funding_pct_1h": 0.0001,
+   "hl_oi_usd": 12800977
   }
  },
  "top_losers": [
   {
-   "coin": "STRN",
-   "chg24h": -30.0,
-   "vol24h_usd": 29849845
+   "coin": "AT",
+   "chg24h": -21.18,
+   "vol24h_usd": 31351260
   },
   {
-   "coin": "EDEN",
-   "chg24h": -29.04,
-   "vol24h_usd": 199218977
+   "coin": "RIVER",
+   "chg24h": -19.4,
+   "vol24h_usd": 86212389
   },
   {
-   "coin": "PONS",
-   "chg24h": -23.26,
-   "vol24h_usd": 30853181
+   "coin": "INIT",
+   "chg24h": -18.86,
+   "vol24h_usd": 85195398
   },
   {
-   "coin": "KORU",
-   "chg24h": -18.26,
-   "vol24h_usd": 67919048
+   "coin": "MINIMAX",
+   "chg24h": -11.82,
+   "vol24h_usd": 40358654
   },
   {
-   "coin": "SNXX",
-   "chg24h": -15.57,
-   "vol24h_usd": 31564656
+   "coin": "ETC",
+   "chg24h": -4.7,
+   "vol24h_usd": 30695702
   }
  ],
  "top_gainers": [
   {
-   "coin": "BTW",
-   "chg24h": 46.16,
-   "vol24h_usd": 153719936
+   "coin": "EDEN",
+   "chg24h": 34.09,
+   "vol24h_usd": 222165136
   },
   {
-   "coin": "WOO",
-   "chg24h": 40.33,
-   "vol24h_usd": 23934725
+   "coin": "MON",
+   "chg24h": 8.21,
+   "vol24h_usd": 24213969
   },
   {
-   "coin": "SHELL",
-   "chg24h": 35.17,
-   "vol24h_usd": 30219965
+   "coin": "PIEVERSE",
+   "chg24h": 5.85,
+   "vol24h_usd": 67875212
   },
   {
-   "coin": "UMA",
-   "chg24h": 16.27,
-   "vol24h_usd": 43030722
+   "coin": "XPL",
+   "chg24h": 4.76,
+   "vol24h_usd": 21254054
   },
   {
-   "coin": "MINIMAX",
-   "chg24h": 15.85,
-   "vol24h_usd": 44852121
+   "coin": "CFX",
+   "chg24h": 4.41,
+   "vol24h_usd": 29672595
   }
  ]
 }
